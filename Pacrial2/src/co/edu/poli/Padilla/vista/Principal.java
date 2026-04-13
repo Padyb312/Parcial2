@@ -83,22 +83,18 @@ public class Principal {
 
 				Camion camionBase2 = (Camion) operaciones.leeruno(codigo);
 				if (camionBase2 != null) {
+
 					// Dato_solicitado#1
-
-					System.out.println("Ingrese Codigo de tranporte (String)");
-					camionBase2.setId(teclado.next());
-
-					// Dato_solicitado#2
 
 					System.out.println("Ingrese Marca de tranporte (String)");
 					camionBase2.setMarca(teclado.next());
 
-					// Dato_solicitado#3
+					// Dato_solicitado#2
 
 					System.out.println("Ingrese Modelo de tranporte (String)");
 					camionBase2.setModelo(teclado.next());
 
-					// Dato_solicitado#4
+					// Dato_solicitado#3
 
 					System.out.println("Ingrese Capacidad de carga del tranporte (double)");
 					camionBase2.setCapacidadDeCarga(teclado.nextDouble());
@@ -107,7 +103,8 @@ public class Principal {
 
 					System.out.println("Ingrese tipo de mercancia del tranporte (String)");
 					camionBase2.setMercancia(teclado.next());
-					System.out.println(operaciones.crear(camionBase2));
+					operaciones.modificar(codigo, camionBase2);
+					System.out.println("Transporte Modificado");
 					break;
 				} else {
 					System.out.println(operaciones.modificar(codigo, null));
